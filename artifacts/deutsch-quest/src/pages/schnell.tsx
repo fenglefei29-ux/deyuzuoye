@@ -30,9 +30,11 @@ export default function Schnell() {
   // Intro Animation Sequence
   useEffect(() => {
     if (phase === "intro") {
-      setTimeout(() => setPhase("split"), 1000);
+      const t = setTimeout(() => setPhase("split"), 1000);
+      return () => clearTimeout(t);
     } else if (phase === "split") {
-      setTimeout(() => setPhase("countdown"), 1500);
+      const t = setTimeout(() => setPhase("countdown"), 1500);
+      return () => clearTimeout(t);
     } else if (phase === "countdown") {
       let count = 3;
       const t = setInterval(() => {
@@ -58,6 +60,7 @@ export default function Schnell() {
       }, 1000);
       return () => clearInterval(t);
     }
+    return undefined;
   }, [phase, unlockModule]);
 
   const handleSubmit = (e: React.FormEvent) => {

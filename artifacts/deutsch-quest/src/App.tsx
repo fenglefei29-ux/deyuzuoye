@@ -9,7 +9,7 @@ import Character from "@/pages/character";
 import Hub from "@/pages/hub";
 import Schnell from "@/pages/schnell";
 import Ewig from "@/pages/ewig";
-import Foto from "@/pages/foto";
+import Formen from "@/pages/formen";
 import Lesen from "@/pages/lesen";
 
 const queryClient = new QueryClient();
@@ -23,7 +23,7 @@ function Router() {
       <Route path="/reise" component={Hub} />
       <Route path="/schnell" component={Schnell} />
       <Route path="/ewig" component={Ewig} />
-      <Route path="/foto" component={Foto} />
+      <Route path="/formen" component={Formen} />
       <Route path="/lesen" component={Lesen} />
       <Route component={NotFound} />
     </Switch>

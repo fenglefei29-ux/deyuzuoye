@@ -41,7 +41,7 @@ export default function Hub() {
           <div className="flex gap-8 md:gap-16">
             <NavLetter letter="S" label="Schnell" onClick={() => setLocation("/schnell")} delay="0ms" />
             <NavLetter letter="E" label="Ewig" onClick={() => setLocation("/ewig")} delay="100ms" />
-            <NavLetter letter="F" label="Foto" onClick={() => setLocation("/foto")} delay="200ms" />
+            <NavLetter letter="F" label="Formen" onClick={() => setLocation("/formen")} delay="200ms" />
             <NavLetter letter="L" label="Lesen" onClick={() => setLocation("/lesen")} delay="300ms" />
           </div>
         </div>
