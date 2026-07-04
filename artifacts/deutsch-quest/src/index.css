@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-card-border: hsl(var(--card-border));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-popover-border: hsl(var(--popover-border));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-primary-border: var(--primary-border);
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-secondary-border: var(--secondary-border);
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-muted-border: var(--muted-border);
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-border: var(--accent-border);
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-destructive-border: var(--destructive-border);
+
+  --font-sans: var(--app-font-sans);
+  --font-serif: var(--app-font-serif);
+  --font-mono: var(--app-font-mono);
+  --font-display: var(--app-font-display);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --animate-chick-walk: chick-walk 2s linear forwards;
+  --animate-pop-in: pop-in 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  
+  @keyframes chick-walk {
+    0% { transform: translateX(0) scaleX(1); }
+    10% { transform: translateX(10%) translateY(-2px) scaleX(1); }
+    20% { transform: translateX(20%) translateY(0) scaleX(1); }
+    30% { transform: translateX(30%) translateY(-2px) scaleX(1); }
+    40% { transform: translateX(40%) translateY(0) scaleX(1); }
+    50% { transform: translateX(50%) translateY(-2px) scaleX(1); }
+    60% { transform: translateX(60%) translateY(0) scaleX(1); }
+    70% { transform: translateX(70%) translateY(-2px) scaleX(1); }
+    80% { transform: translateX(80%) translateY(0) scaleX(1); }
+    90% { transform: translateX(90%) translateY(-2px) scaleX(1); }
+    100% { transform: translateX(100%) translateY(0) scaleX(1); }
+  }
+
+  @keyframes pop-in {
+    0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+}
+
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  /* Storybook travel journal palette */
+  --background: 44 60% 94%; /* #fdf6e3 Warm parchment */
+  --foreground: 20 23% 19%; /* #3e2723 Dark leather brown */
+  
+  --border: 34 30% 80%;
+  --input: 34 30% 80%;
+  --ring: 0 65% 51%; /* Red focus ring */
+
+  --card: 45 74% 96%; /* Lighter parchment */
+  --card-foreground: 20 23% 19%;
+  --card-border: 34 30% 80%;
+
+  --popover: 45 74% 96%;
+  --popover-foreground: 20 23% 19%;
+  --popover-border: 34 30% 80%;
+
+  --primary: 0 65% 51%; /* #d32f2f Wax seal red */
+  --primary-foreground: 0 0% 100%;
+  --primary-border: 0 65% 45%;
+
+  --secondary: 124 43% 39%; /* #388e3c Forest green */
+  --secondary-foreground: 0 0% 100%;
+  --secondary-border: 124 43% 35%;
+
+  --muted: 40 40% 88%;
+  --muted-foreground: 20 15% 40%;
+  --muted-border: 40 40% 84%;
+
+  --accent: 38 92% 50%; /* #f59e0b Golden yellow */
+  --accent-foreground: 20 23% 19%;
+  --accent-border: 38 92% 45%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --destructive-border: 0 84% 50%;
+
+  --app-font-sans: 'Plus Jakarta Sans', sans-serif;
+  --app-font-serif: 'Playfair Display', serif;
+  --app-font-mono: 'Space Mono', monospace;
+  --app-font-display: 'Fraunces', serif;
+
+  --radius: 0.75rem; 
+}
+
+.dark {
+  /* We default to light mode, dark mode not required but we map it simply if needed */
+  --background: 20 23% 19%;
+  --foreground: 44 60% 94%;
+  --border: 20 20% 30%;
+  --input: 20 20% 30%;
+  --ring: 0 65% 51%;
+  --card: 20 20% 23%;
+  --card-foreground: 44 60% 94%;
+  --card-border: 20 20% 30%;
+  --popover: 20 20% 23%;
+  --popover-foreground: 44 60% 94%;
+  --popover-border: 20 20% 30%;
+  --primary: 0 65% 51%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 124 43% 39%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 20 20% 25%;
+  --muted-foreground: 44 30% 70%;
+  --accent: 38 92% 50%;
+  --accent-foreground: 20 23% 19%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground selection:bg-primary/20;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-foreground;
+  }
+}

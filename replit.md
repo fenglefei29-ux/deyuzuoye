@@ -1,6 +1,6 @@
-# [Project name]
+# Deutsch Quest
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A gamified German-learning website: a role-play journey through Germany, Austria, and Switzerland, with a 5-question placement test (level S if >60% correct, else A), a character/passport system, creative letter-based navigation (Schnell speed quiz, Ewig mistake-review loop, Foto culture gallery), and a synced-cursor typewriter reading trainer.
 
 ## Run & Operate
 

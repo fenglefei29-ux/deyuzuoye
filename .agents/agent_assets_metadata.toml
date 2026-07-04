@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "C0GJR0Z8Rp8MZ1mSI0Rjr"
+uri = "file://artifacts/deutsch-quest/public/images/bg-munich.png"
+type = "image"
+title = "Munich city backdrop illustration"
+
+[[generated]]
+id = "d1opc5emQk47181aOryRi"
+uri = "file://artifacts/deutsch-quest/public/images/bg-berlin.png"
+type = "image"
+title = "Berlin city backdrop illustration"
+
+[[generated]]
+id = "xHXdTe-Egak_C5hGf5Xdp"
+uri = "file://artifacts/deutsch-quest/public/images/avatar-1.png"
+type = "image"
+title = "Male traveler avatar"
+
+[[generated]]
+id = "7KOm0p_jEf-ZecFfiSyD0"
+uri = "file://artifacts/deutsch-quest/public/images/avatar-2.png"
+type = "image"
+title = "Female traveler avatar"
